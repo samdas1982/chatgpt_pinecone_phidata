@@ -1,0 +1,9 @@
+streamlit
+pandas
+python-dotenv
+matplotlib
+sentence-transformers
+pinecone
+phidata
+google-generativeai
+openpyxl
